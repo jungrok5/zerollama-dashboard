@@ -106,3 +106,10 @@ or `?log=` to disable the panel explicitly.
 [MIT](LICENSE). Inspired by
 [abhiFSD/llama.cpp-Monitor-Dashboard](https://github.com/abhiFSD/llama.cpp-Monitor-Dashboard).
 Contributing? See [CLAUDE.md](CLAUDE.md).
+
+---
+
+## Author
+
+**Jeongrok Oh** (오정록) — Technical Director · MMO Server Architect
+[Résumé](https://jungrok5.github.io/resume/en/) · [GitHub](https://github.com/jungrok5) · [LinkedIn](https://www.linkedin.com/in/jungrok5)
